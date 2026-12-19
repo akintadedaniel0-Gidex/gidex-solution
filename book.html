@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gidex Solutions — Book Appointment</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html">Gidex Solutions</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a class="active" href="book.html">Book Appointment</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="page-title">
+      <h1>Book an Appointment</h1>
+      <p>Pick your service, preferred date, and time slot.</p>
+    </div>
+
+    <div class="card">
+      <form id="bookingForm">
+        <div>
+          <label for="clientName">Full Name</label>
+          <input id="clientName" type="text" placeholder="Jane Doe" required>
+        </div>
+
+        <div>
+          <label for="clientEmail">Email Address</label>
+          <input id="clientEmail" type="email" placeholder="jane@example.com" required>
+        </div>
+
+        <div>
+          <label for="serviceChoice">Service</label>
+          <select id="serviceChoice" required>
+            <option value="">Select a service...</option>
+            <option value="Booking Setup">Booking Setup</option>
+            <option value="Monthly Booking Support">Monthly Booking Support</option>
+            <option value="Custom Booking Workflow">Custom Booking Workflow</option>
+          </select>
+        </div>
+
+        <div class="grid">
+          <div>
+            <label for="bookingDate">Preferred Date</label>
+            <input id="bookingDate" type="date" required>
+          </div>
+          <div>
+            <label for="bookingTime">Preferred Time</label>
+            <select id="bookingTime" required>
+              <option value="">Choose time...</option>
+              <option value="09:00 AM">09:00 AM</option>
+              <option value="11:30 AM">11:30 AM</option>
+              <option value="02:00 PM">02:00 PM</option>
+              <option value="04:30 PM">04:30 PM</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label for="bookingNotes">Notes (Optional)</label>
+          <textarea id="bookingNotes" rows="3" placeholder="Share any details about your request..."></textarea>
+        </div>
+
+        <p><small>This is a website demo. Submissions are not sent or stored.</small></p>
+        <button class="btn" type="submit">Submit Demo Request</button>
+      </form>
+
+      <div id="bookingConfirmation" class="confirmation"></div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Gidex Solutions. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
